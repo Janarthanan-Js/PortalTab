@@ -97,7 +97,7 @@ python -m http.server 8000
 Open the following URL in two or more separate browser windows:
 
 ```text
-http://localhost:8000/
+https://portaltab-virid.vercel.app/
 ```
 
 ### 3. Position the windows
@@ -306,17 +306,12 @@ If the timeout expires, `resolveHandoffTimeout()` sends a cancellation message a
 | Multiple windows | Three or more windows can communicate |
 | Teardown | No console errors during normal window closure |
 
-## Limitations
-
-- Balls do not collide with each other and may overlap visually.
-- BroadcastChannel communication requires the same origin and browser profile.
-- Browser window-coordinate calculations can vary slightly depending on browser chrome and operating-system window positioning.
-- Live deployment must be completed separately.
-
 ## Live Demo
 
-**Live Website:** Add your deployed URL here.
+**Live Website:** https://portaltab-virid.vercel.app/
 
 ## Author
+
+Janarthanan Js
 
 Developed using Vanilla JavaScript, HTML, CSS, Canvas, and the BroadcastChannel API for Script Wars 2026.
