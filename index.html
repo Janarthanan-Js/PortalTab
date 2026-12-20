@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>PortalTab — Cross-Window Physics Handoff</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="Portal physics canvas"></canvas>
+
+  <div id="edge-left" class="portal-edge left" aria-hidden="true"></div>
+  <div id="edge-right" class="portal-edge right" aria-hidden="true"></div>
+  <div id="edge-top" class="portal-edge top" aria-hidden="true"></div>
+  <div id="edge-bottom" class="portal-edge bottom" aria-hidden="true"></div>
+
+  <header class="hud">
+    <div class="hud-row">
+      <span class="dot" id="status-dot"></span>
+      <strong id="status-text">Searching for peer…</strong>
+    </div>
+    <div class="hud-row muted">
+      <span>WINDOW</span>
+      <code id="window-id">…</code>
+      <span id="ball-state">NO BALL</span>
+    </div>
+    <div class="hud-row muted small" id="geometry">measuring viewport…</div>
+  </header>
+
+  <div class="controls">
+    <button id="spawn" type="button" title="Reset / Spawn ball (Space)">Reset / Spawn Ball</button>
+  </div>
+
+  <div class="hint">
+    <span><b>Drag</b> on the canvas to flick the ball</span>
+    <span><b>Space</b> to spawn</span>
+    <span>Place windows edge-to-edge</span>
+  </div>
+
+  <script src="portal-tab.js"></script>
+</body>
+</html>
